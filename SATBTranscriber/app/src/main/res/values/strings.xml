@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">SATB Transcriber</string>
+    <string name="input_type_label">What does your audio contain?</string>
+    <string name="mode_melody">Single melody</string>
+    <string name="mode_choir_mix">Full SATB mix</string>
+    <string name="pick_audio_file">Choose Audio File</string>
+    <string name="record_audio">Record Audio</string>
+    <string name="stop_recording">Stop Recording</string>
+    <string name="recording_in_progress">Recording…</string>
+    <string name="no_audio_selected">No audio selected yet.</string>
+    <string name="ready_to_transcribe">Ready: %1$s</string>
+    <string name="transcribe_to_satb">Transcribe to SATB</string>
+    <string name="uploading">Uploading and transcribing… this can take a minute.</string>
+    <string name="transcription_done">Done — Key: %1$s, Time: %2$s</string>
+    <string name="transcription_failed">Transcription failed (HTTP %1$s)</string>
+    <string name="transcription_error">Error: %1$s</string>
+    <string name="score_title">Transcribed Score</string>
+    <string name="key_time_label">Key: %1$s   •   Time: %2$s</string>
+    <string name="download_pdf">Download PDF</string>
+    <string name="download_midi">Download MIDI</string>
+    <string name="share_file">Share file</string>
+    <string name="download_failed">Download failed: %1$s</string>
+</resources>
